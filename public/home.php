@@ -2,7 +2,7 @@
 require_once __DIR__ . '/../src/lib.php';
 include __DIR__ . '/../partials/header.php';
 ?>
-<section class="max-w-6xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+<section class="max-w-6xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 items-center pt-6">
   <div>
     <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Belajar, Bermain, dan Berkembang di Sekolah Dasar Teknologi Aldenaire</h1>
     <p class="mt-4 text-gray-600 max-w-xl">Sekolah dasar yang menempatkan kreativitas dan karakter anak sebagai prioritas. Kurikulum berbasis proyek dengan kegiatan ekstrakurikuler yang menyenangkan.</p>
@@ -28,9 +28,9 @@ include __DIR__ . '/../partials/header.php';
   </div>
 
   <div class="flex justify-center md:justify-end">
-    <div class="w-full max-w-md rounded-2xl overflow-hidden shadow-lg bg-gradient-to-br from-white to-gray-50 p-6">
-      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop" alt="kelas" class="w-full h-56 object-cover rounded-lg mb-4">
-      <div class="text-sm text-gray-600">Kegiatan belajar interaktif bersama guru</div>
+    <div class="w-full max-w-md rounded-2xl overflow-hidden shadow-lg bg-[#182c50] p-6">
+      <img src="/assets/images/banner-home.png" alt="kelas" class="w-full h-56 object-cover rounded-lg mb-4">
+      <div class="text-sm text-white text-center">Gedung Sekolah Dasar Teknologi Aldenaire</div>
     </div>
   </div>
 </section>

@@ -9,6 +9,11 @@ if (!isset($_SESSION['users'])) {
             'name' => 'Admin',
             'email' => 'admin@example.com',
             'password' => password_hash('password123', PASSWORD_DEFAULT),
+        ],
+        'admin@aldenaire.sch.id' => [
+            'name' => 'Super Admin',
+            'email' => 'admin@aldenaire.sch.id',
+            'password' => password_hash('admin', PASSWORD_DEFAULT),
         ]
     ];
 }

@@ -3,9 +3,9 @@ require_once __DIR__ . '/../src/lib.php';
 include __DIR__ . '/../partials/header.php';
 
 $programs = [
-  ['id'=>1,'title'=>'STEM & Coding','desc'=>'Kelas dasar pemrograman dan robotik untuk anak.','img'=>'https://picsum.photos/seed/stem/600/400'],
-  ['id'=>2,'title'=>'Seni & Kreativitas','desc'=>'Menggambar, musik, dan drama untuk menumbuhkan ekspresi.','img'=>'https://picsum.photos/seed/seni/600/400'],
-  ['id'=>3,'title'=>'Olahraga & Keterampilan','desc'=>'Badminton, futsal, dan senam untuk kesehatan.','img'=>'https://picsum.photos/seed/olahraga/600/400']
+  ['id'=>1,'title'=>'Pembelajaran Komputasional','desc'=>'Kelas dasar pemrograman dan robotik untuk anak.','img'=>'https://picsum.photos/seed/stem/600/400'],
+  ['id'=>2,'title'=>'Program Kepemimpinan','desc'=>'Menggambar, musik, dan drama untuk menumbuhkan ekspresi.','img'=>'https://picsum.photos/seed/seni/600/400'],
+  ['id'=>3,'title'=>'Digital Litersi & Etika Internet','desc'=>'Badminton, futsal, dan senam untuk kesehatan.','img'=>'https://picsum.photos/seed/olahraga/600/400']
 ];
 ?>
 <section class="max-w-6xl mx-auto px-4 md:px-8 py-12">

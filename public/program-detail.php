@@ -3,9 +3,9 @@ require_once __DIR__ . '/../src/lib.php';
 include __DIR__ . '/../partials/header.php';
 
 $all = [
-  1 => ['title'=>'STEM & Coding','desc'=>'Kelas dasar pemrograman dan robotik untuk anak.','content'=>'Materi pengantar coding, robotik sederhana, logika dan sains.','img'=>'https://picsum.photos/seed/stem/1000/600'],
-  2 => ['title'=>'Seni & Kreativitas','desc'=>'Menggambar, musik, dan drama.','content'=>'Kegiatan ekstrakurikuler yang fokus pada ekspresi seni.','img'=>'https://picsum.photos/seed/seni/1000/600'],
-  3 => ['title'=>'Olahraga & Keterampilan','desc'=>'Badminton, futsal, senam.','content'=>'Program fisik untuk kebugaran dan kerja tim.','img'=>'https://picsum.photos/seed/olahraga/1000/600']
+  1 => ['title'=>'Pembelajaran Komputasional','desc'=>'Kelas dasar pemrograman dan robotik untuk anak.','content'=>'Materi pengantar coding, robotik sederhana, logika dan sains.','img'=>'https://picsum.photos/seed/stem/1000/600'],
+  2 => ['title'=>'Program Kepemimpinan','desc'=>'Menggambar, musik, dan drama.','content'=>'Kegiatan ekstrakurikuler yang fokus pada ekspresi seni.','img'=>'https://picsum.photos/seed/seni/1000/600'],
+  3 => ['title'=>'Digital Litersi & Etika Internet','desc'=>'Badminton, futsal, senam.','content'=>'Program fisik untuk kebugaran dan kerja tim.','img'=>'https://picsum.photos/seed/olahraga/1000/600']
 ];
 
 $id = intval($_GET['id'] ?? 0);
