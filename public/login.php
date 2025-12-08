@@ -12,6 +12,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (attempt_login($email, $password)) {
       $redirect = $_SESSION['redirect_after_login'] ?? '/dashboard.php';
       unset($_SESSION['redirect_after_login']);
+      $_SESSION['flash_login_success'] = true;
       header('Location: ' . $redirect);
       exit;
     } else {
@@ -41,4 +42,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </form>
   </div>
 </section>
-<?php include __DIR__ . '/../partials/footer.php'; ?>
+</section>
+<?php 
+if (isset($_GET['logged_out'])) {
+    echo "<script>
+        Swal.fire({
+            title: 'Logout Berhasil',
+            text: 'Anda sudah Logout!',
+            icon: 'success'
+        });
+    </script>";
+}
+include __DIR__ . '/../partials/footer.php'; 
+?>
